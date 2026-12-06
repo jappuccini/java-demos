@@ -22,13 +22,24 @@ public class Example {
     for (Animal animal : animals) {
       animal.makeSound();
 
-      if (animal instanceof Dog dog) {
+      if (animal instanceof Dog) {
+        Dog dog = (Dog) animal;
         dog.bark();
       }
 
-      if (animal instanceof Cat cat) {
+      if (animal instanceof Cat) {
+        Cat cat = (Cat) animal;
         cat.meow();
       }
+
+      // Pattern Matching (Java 16+), alternative Kurzform:
+      // if (animal instanceof Dog dog) {
+      //   dog.bark();
+      // }
+      //
+      // if (animal instanceof Cat cat) {
+      //   cat.meow();
+      // }
     }
   }
 }
