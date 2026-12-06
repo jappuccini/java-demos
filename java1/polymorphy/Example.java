@@ -20,6 +20,7 @@ public class Example {
     animals.add(new Cat());
     animals.add(new Dog());
     for (Animal animal : animals) {
+      animal.makeSound();
 
       if (animal instanceof Dog) {
         Dog dog = (Dog) animal;
@@ -30,6 +31,15 @@ public class Example {
         Cat cat = (Cat) animal;
         cat.meow();
       }
+
+      // Pattern Matching (Java 16+), alternative Kurzform:
+      // if (animal instanceof Dog dog) {
+      //   dog.bark();
+      // }
+      //
+      // if (animal instanceof Cat cat) {
+      //   cat.meow();
+      // }
     }
   }
 }
