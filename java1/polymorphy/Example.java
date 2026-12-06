@@ -20,14 +20,13 @@ public class Example {
     animals.add(new Cat());
     animals.add(new Dog());
     for (Animal animal : animals) {
+      animal.makeSound();
 
-      if (animal instanceof Dog) {
-        Dog dog = (Dog) animal;
+      if (animal instanceof Dog dog) {
         dog.bark();
       }
 
-      if (animal instanceof Cat) {
-        Cat cat = (Cat) animal;
+      if (animal instanceof Cat cat) {
         cat.meow();
       }
     }
