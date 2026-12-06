@@ -8,6 +8,6 @@ public class Example {
     steffen.printName();
     mirco.printName();
     mirco.middleName.ifPresentOrElse(
-        (middleName) -> System.out.println(middleName), () -> System.out.println("No Name"));
+        middleName -> System.out.println(middleName), () -> System.out.println("No Name"));
   }
 }

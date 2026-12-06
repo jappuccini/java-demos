@@ -22,19 +22,17 @@ public class Example {
     // Terminal ist erforderlich!
     // Denn ohne Terminal Operation passiert nichts:
     names.stream()
-        .map(
-            name -> {
-              System.out.println("Map Funktion"); // wird nicht ausgegeben
-              return name;
-            });
+        .map(name -> {
+          System.out.println("Map Funktion"); // wird nicht ausgegeben
+          return name;
+        });
 
     // Mit Terminal Operation passiert was:
     names.stream()
-        .map(
-            name -> {
-              System.out.println("Map Funktion"); // wird ausgegeben
-              return name;
-            })
+        .map(name -> {
+          System.out.println("Map Funktion"); // wird ausgegeben
+          return name;
+        })
         .forEach(System.out::println);
 
     // Pipeline nur einmal Nutzbar

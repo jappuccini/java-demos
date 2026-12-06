@@ -10,11 +10,9 @@ public class Example {
     dogsInventory.put(new Dog("Bello", 2), "Marianna");
     System.out.println(dogsInventory.size());
     dogsInventory.entrySet().stream()
-        .forEach(
-            (k) -> {
-              System.out.println(
-                  "Key: " + k.getKey().toString() + "Value: " + k.getValue().toString());
-            });
+        .forEach(k -> {
+          System.out.println("Key: " + k.getKey().toString() + "Value: " + k.getValue().toString());
+        });
 
     // cats und jeweilige besitzende
     HashMap<Cat, String> catsInventory = new HashMap<>();
@@ -23,10 +21,8 @@ public class Example {
     catsInventory.put(cat1, "Marianna");
     catsInventory.put(cat2, "Steffen");
     catsInventory.entrySet().stream()
-        .forEach(
-            (k) -> {
-              System.out.println(
-                  "Key: " + k.getKey().toString() + "Value: " + k.getValue().toString());
-            });
+        .forEach(k -> {
+          System.out.println("Key: " + k.getKey().toString() + "Value: " + k.getValue().toString());
+        });
   }
 }

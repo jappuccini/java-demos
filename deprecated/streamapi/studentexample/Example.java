@@ -76,7 +76,7 @@ public class Example {
     System.out.println(sum3);
 
     // Methodenreferenzen
-    students.forEach((student) -> System.out.println(student));
+    students.forEach(student -> System.out.println(student));
     students.forEach(System.out::println);
 
     class OneTimePrinter {
@@ -85,7 +85,7 @@ public class Example {
       }
     }
 
-    students.forEach((student) -> new OneTimePrinter(student));
+    students.forEach(student -> new OneTimePrinter(student));
     students.forEach(OneTimePrinter::new);
 
     long sum4 = students.stream().filter(Example.composedLambdas(24, 20)).count();
